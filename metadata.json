@@ -1,0 +1,6 @@
+{
+  "name": "DailyFlow",
+  "description": "Mobile-friendly daily habit tracker, activity timeline, guided routines, calendar, reminders, alarms, and personal insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
